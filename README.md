@@ -1,5 +1,4 @@
-## Hi there 👋
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=25&pause=1000&color=0D9219&width=435&lines=Hello+human!)](https://git.io/typing-svg)
+## [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=25&pause=1000&color=0D9219&width=435&lines=Hello+human!)](https://git.io/typing-svg)
 - I'm William, a computer engineering student at Cefet MG since 2024.
 - I am currently conducting my second undergraduate research project, focusing on automatic fake news detection. I really LOVE Machine Learning!
 - I program in Java, CPP, C, Python, Lua, JS, TS, React.
