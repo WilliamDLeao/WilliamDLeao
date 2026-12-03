@@ -10,7 +10,7 @@
 - I've won 3rd place on the Feira Brasileira de Iniciação Científica and 2nd place on META!
 - I am open to interships!
 ## Gallery
-[<img src="gallery/febic.jpg" width="400" alt="Tela 2">](gallery/febic.jpg)
+[<img src="gallery/Captura de tela de 2026-12-03 11-29-27.png" width="400" alt="Tela 2">](gallery/febic.jpg)
 [<img src="gallery/meta.jpeg" width="400" height="355" alt="Tela 2">](gallery/meta.jpeg)
 [<img src="gallery/job_interview.png" width="250" alt="Tela 1">](gallery/job_interview.png)
 [<img src="gallery/ai.png" width="250" alt="Tela 2">](gallery/ai.png)
