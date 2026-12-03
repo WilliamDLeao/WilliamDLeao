@@ -14,6 +14,10 @@
 [<img src="gallery/meta.jpeg" width="255" alt="Tela 2">](gallery/meta.jpeg)
 [<img src="gallery/job_interview.png" width="250" alt="Tela 1">](gallery/job_interview.png)
 [<img src="gallery/ai.png" width="250" alt="Tela 2">](gallery/ai.png)
+[<img src="gallery/Screenshot 2026-06-10 101653.png" width="250" alt="Tela 2">](gallery/ai.png)
+[<img src="gallery/Screenshot 2026-06-10 101918.png" width="250" alt="Tela 2">](gallery/ai.png)
+[<img src="gallery/Screenshot 2026-06-10 102017.png" width="250" alt="Tela 2">](gallery/ai.png)
+[<img src="gallery/Screenshot 2026-06-10 102227.png" width="250" alt="Tela 2">](gallery/ai.png)
 
 
 ## GitHub Stats 📈
