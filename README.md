@@ -17,7 +17,7 @@
 [<img src="gallery/Screenshot 2026-06-11 095240.png" width="300" alt="Tela 2">](gallery/ai.png)
 [<img src="gallery/Screenshot 2026-06-10 101653.png" width="267" alt="Tela 2">](gallery/ai.png)
 [<img src="gallery/Screenshot 2026-06-10 101918.png" width="267" alt="Tela 2">](gallery/ai.png)
-[<img src="gallery/Screenshot 2026-06-10 102017.png" width="267" alt="Tela 2">](gallery/ai.png)
+[<img src="gallery/Screenshot 2026-06-10 102017.png" width="266" alt="Tela 2">](gallery/ai.png)
 
 
 ## GitHub Stats 📈
